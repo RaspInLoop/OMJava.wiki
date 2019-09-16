@@ -4,6 +4,7 @@
 On a fresh pull of code (without any local modification)
 
 `set OPENMODELICAHOME=C:\OpenModelica1.12.0-64bit`
+
 `mvn release:prepare -DpushChanges=false`
 
 then answer to the following question
