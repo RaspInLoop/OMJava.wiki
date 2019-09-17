@@ -5,7 +5,7 @@ On a fresh pull of code (without any local modification)
 
 `set OPENMODELICAHOME=C:\OpenModelica1.12.0-64bit`  only if you want to run unittests
 
-`mvn release:prepare -DpushChanges=false -Darguments="-DskipTests" -DskipTests -Dresume=false`
+`mvn release:prepare -DpushChanges=false -Darguments="-DskipTests -Dgpg.skip" -DskipTests -Dresume=false`
 
 then answer to the following question
 
